@@ -144,7 +144,7 @@ export default function HomePage() {
             <span className="flex h-7 w-7 sm:h-8 sm:w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 to-pink-600 text-slate-950 shadow">
               <Bot className="h-4 w-4 sm:h-5 sm:w-5" />
             </span>
-            <span>AI බොරු අල්ලන්නා</span>
+            <span>AI Lie Detector</span>
           </button>
 
           {started && !finished && (
